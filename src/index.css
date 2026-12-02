@@ -23,6 +23,7 @@ body {
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; }
 
 .eyebrow {
+  text-shadow: 0 1px 4px rgba(0,0,0,.75);
   color: var(--gold);
   font-size: 0.75rem;
   font-weight: 600;
